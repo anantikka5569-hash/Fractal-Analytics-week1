@@ -11,7 +11,8 @@ To develop foundational knowledge of Python programming, logical thinking, data 
 
  Week 1 Activities
 1. Completed a baseline assessment in Python, logical thinking and data literacy.
-2. Set up and verified the Python development environment.
+2. Since Jupyter Notebook was blocked by Windows Device Guard, change this to:
+Installed and verified Python 3.13 and pip. Attempted to configure Jupyter Notebook, but encountered a Windows Application Control restriction. Used Google Colab for Python practice.
 3. Practised Python variables, data types and input/output.
 4. Solved conditional statements and loop exercises.
 5. Created a GitHub repository to document learning progress.
